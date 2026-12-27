@@ -24,11 +24,6 @@
   time.timeZone = "America/New_York";
   i18n.defaultLocale = "en_US.UTF-8";
 
-  services.xserver.xkb = {
-    layout = "us";
-    variant = "";
-  };
-
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users."rdahlke" = {
     isNormalUser = true;
@@ -43,17 +38,9 @@
   environment.systemPackages = [
     pkgs.git
     pkgs.gnupg
-    pkgs.google-chrome
     pkgs.python3
     pkgs.vim
   ];
-
-  services.desktopManager.cosmic.enable = true;
-  services.displayManager.cosmic-greeter.enable = true;
-
-  services.spice-vdagentd.enable = true;
-  services.spice-webdavd.enable = true;
-  services.qemuGuest.enable = true;
 
   # `system.stateVersion` come from configuration.init.nix
 }

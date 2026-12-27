@@ -23,6 +23,7 @@
           ./disko-config.nix
           ./configuration.init.nix
           ./configuration.nix
+          ./closet.nix
         ];
         specialArgs = { inherit hostname; };
       };
